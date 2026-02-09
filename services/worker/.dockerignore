@@ -1,0 +1,34 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Debug and Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment secrets (Never bake these into images!)
+.env
+.env.local
+.env.production
+
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files (Optional, prevents recursive copying)
+Dockerfile
+docker-compose.yml
+.dockerignore

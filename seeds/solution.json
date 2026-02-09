@@ -1,0 +1,8 @@
+{
+  "unassigned_orders": ["order_101", "order_102", "order_103", "order_104", "order_105"],
+  "assignments": [
+    { "vehicle_id": "vehicle_v01", "route": [] },
+    { "vehicle_id": "vehicle_v02", "route": [] },
+    { "vehicle_id": "vehicle_v03", "route": [] }
+  ]
+}

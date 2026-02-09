@@ -1,0 +1,40 @@
+/* frontend/src/styles/Layout.css */
+.dispatch-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f4f7f6;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.top-bar {
+  display: flex;
+  height: 300px;
+  background: #ffffff;
+  border-bottom: 2px solid #e0e6ed;
+  overflow-x: auto;
+  padding: 15px;
+  gap: 15px;
+}
+
+.main-content {
+  display: flex;
+  flex: 1; /* Takes up remaining height */
+  overflow: hidden;
+}
+
+.sidebar-unassigned {
+  width: 320px;
+  background: #fff;
+  border-right: 2px solid #e0e6ed;
+  display: flex;
+  flex-direction: column;
+}
+
+.map-viewport {
+  flex: 1;
+  position: relative;
+  background: #e5e5e5;
+}
